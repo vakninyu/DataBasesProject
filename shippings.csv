@@ -1,0 +1,150 @@
+Track_ID,Street,Number,City,Zip,Shipping_Method,Shipping_Cost,Estimated_Date,Status
+30065,Park Avenue,55,beer sheva,23599,Express,15.22,01/01/2023,Awaiting Pickup
+37920,Main Street,1,miami,19602,Express,16.98,02/01/2023,Processing
+38710,Park Avenue,10,miami,48456,Overnight,15.29,02/01/2023,Delivered
+37789,Church Street,42,new york,79708,Overnight,16.27,02/01/2023,Awaiting Pickup
+31772,Main Street,68,ness ziona,62607,Overnight,10,02/01/2023,In Transit
+38521,High Street,16,beer sheva,74354,Standard,9.26,06/01/2023,Delivered
+34379,High Street,1,new york,13030,Overnight,15.69,06/01/2023,Processing
+39641,High Street,54,new york,94768,Standard,9.33,08/01/2023,Ready to Ship
+35573,Main Street,88,miami,96273,Standard,7.19,09/01/2023,Delayed
+30493,High Street,38,new york,69584,Overnight,17.1,10/01/2023,Out for Delivery
+38135,Pine Road,40,santiago,93136,Standard,14.35,11/01/2023,Delayed
+38820,High Street,23,miami,65246,Standard,15.58,12/01/2023,Ready to Ship
+37591,Cedar Lane,63,ness ziona,41031,Standard,17.6,12/01/2023,Delivered
+37090,Elm Street,90,new york,39342,Overnight,12.33,12/01/2023,Processing
+36193,Broadway,95,beer sheva,76138,Overnight,18.72,12/01/2023,In Transit
+31862,Elm Street,91,new york,11741,Standard,7.93,16/01/2023,Out for Delivery
+33091,Main Street,13,eilat,80773,Overnight,5.46,17/01/2023,Delivered
+32609,Church Street,48,miami,52704,Express,18.7,17/01/2023,Delivered
+34356,Maple Avenue,39,new york,11198,Express,17.87,17/01/2023,Out for Delivery
+31517,High Street,32,ness ziona,17161,Express,19.06,20/01/2023,Delivered
+35253,Elm Street,67,new york,14581,Express,8.1,21/01/2023,Ready to Ship
+38945,Elm Street,69,new york,18445,Express,15.05,22/01/2023,Processing
+38667,Cedar Lane,82,beer sheva,21443,Overnight,13.38,23/01/2023,Awaiting Pickup
+31276,Cedar Lane,46,new york,45739,Express,5.77,24/01/2023,Delivered
+35327,Park Avenue,7,minchen,11384,Overnight,16.02,25/01/2023,Ready to Ship
+32486,Oak Street,28,tel aviv,28675,Standard,12.49,25/01/2023,Out for Delivery
+36184,Pine Road,35,miami,40258,Standard,11.87,27/01/2023,Delayed
+35514,Broadway,69,miami,79037,Express,8.15,27/01/2023,Ready to Ship
+36268,Broadway,3,minchen,53362,Standard,12.61,29/01/2023,Out for Delivery
+35322,Elm Street,89,miami,58639,Standard,11.17,29/01/2023,Delivered
+32413,Pine Road,39,new york,93755,Express,19.46,29/01/2023,Awaiting Pickup
+33128,Pine Road,92,miami,74542,Standard,17.9,01/02/2023,Out for Delivery
+37624,Cedar Lane,62,miami,32399,Express,9.69,02/02/2023,Awaiting Pickup
+32849,Cedar Lane,69,ness ziona,74031,Standard,9.45,03/02/2023,Out for Delivery
+33831,Cedar Lane,17,miami,68669,Express,17.66,04/02/2023,Delayed
+31407,High Street,85,new york,48348,Express,14.74,05/02/2023,Delayed
+34875,Main Street,97,eilat,13743,Standard,9.72,06/02/2023,Processing
+31814,Cedar Lane,30,minchen,51492,Express,15.64,07/02/2023,Processing
+34738,High Street,45,ness ziona,43646,Express,11.63,08/02/2023,Ready to Ship
+36608,Oak Street,78,miami,65006,Express,14.87,09/02/2023,Awaiting Pickup
+30748,Oak Street,100,miami,50134,Express,19.36,10/02/2023,Processing
+36168,Park Avenue,90,miami,60707,Express,18.74,10/02/2023,Delivered
+32807,Main Street,76,santiago,98199,Express,13.94,12/02/2023,Awaiting Pickup
+35787,Church Street,89,miami,64176,Overnight,18.04,13/02/2023,Delayed
+30718,Elm Street,2,miami,58779,Standard,10.48,13/02/2023,Delivered
+37615,Maple Avenue,57,miami,55354,Standard,19.09,15/02/2023,In Transit
+37206,Main Street,92,new york,88496,Express,12.16,16/02/2023,Processing
+39406,Cedar Lane,41,ness ziona,85499,Express,7.49,16/02/2023,Awaiting Pickup
+32343,Church Street,98,new york,16277,Express,12.28,16/02/2023,Delayed
+30737,Maple Avenue,21,beer sheva,77039,Overnight,10.81,19/02/2023,Out for Delivery
+39556,Main Street,7,beer sheva,74787,Standard,19.99,20/02/2023,Awaiting Pickup
+34777,Broadway,28,miami,66430,Express,8.31,21/02/2023,In Transit
+36628,Maple Avenue,91,new york,17760,Standard,16.84,22/02/2023,Processing
+36875,Park Avenue,80,new york,78184,Express,6.05,22/02/2023,Out for Delivery
+34931,Pine Road,8,minchen,36636,Overnight,17,22/02/2023,Delayed
+34657,Park Avenue,17,miami,79669,Express,7.17,25/02/2023,Delayed
+36310,Park Avenue,98,minchen,85196,Overnight,17.17,26/02/2023,In Transit
+31826,Maple Avenue,28,miami,29256,Standard,18.51,26/02/2023,Delayed
+37463,Broadway,92,miami,56348,Overnight,11.33,28/02/2023,Awaiting Pickup
+31321,High Street,71,miami,34815,Standard,13.12,28/02/2023,Ready to Ship
+35498,Maple Avenue,1,miami,81271,Express,7.93,02/03/2023,Delayed
+39370,Broadway,27,miami,49714,Standard,8.06,02/03/2023,Out for Delivery
+37449,Pine Road,74,miami,95101,Standard,6.38,04/03/2023,Delivered
+36056,Main Street,76,miami,66820,Express,16.98,05/03/2023,Ready to Ship
+38154,Cedar Lane,17,miami,20821,Standard,11.63,06/03/2023,Delivered
+33265,Pine Road,62,eilat,32322,Express,11.09,06/03/2023,Processing
+31368,Pine Road,58,new york,28471,Standard,13.46,08/03/2023,Out for Delivery
+31322,Broadway,53,new york,45337,Express,17.37,09/03/2023,Awaiting Pickup
+36572,Church Street,37,ness ziona,53563,Express,18.86,09/03/2023,Out for Delivery
+37809,Broadway,45,miami,78459,Overnight,18.15,11/03/2023,Ready to Ship
+33721,Church Street,60,ness ziona,57564,Overnight,5.68,11/03/2023,Processing
+37250,Broadway,68,new york,49078,Express,16.88,13/03/2023,Delayed
+30946,Oak Street,63,eilat,29943,Overnight,14.56,13/03/2023,Processing
+39794,Oak Street,30,minchen,46103,Standard,11.53,15/03/2023,Processing
+36831,Main Street,80,ness ziona,73657,Overnight,6.24,15/03/2023,Out for Delivery
+37243,Pine Road,53,new york,10470,Overnight,9.4,17/03/2023,Out for Delivery
+37360,Elm Street,26,new york,99679,Standard,11.3,18/03/2023,Delivered
+31487,Church Street,93,new york,41714,Overnight,9.5,19/03/2023,Delayed
+36028,Elm Street,47,ness ziona,59823,Standard,14.79,20/03/2023,Delivered
+32139,Maple Avenue,82,new york,27674,Express,16.82,20/03/2023,Awaiting Pickup
+39965,Main Street,92,tel aviv,50539,Standard,12.63,22/03/2023,Ready to Ship
+37755,Church Street,75,beer sheva,73256,Standard,10.74,22/03/2023,In Transit
+39050,Cedar Lane,15,new york,48703,Overnight,10.46,24/03/2023,Processing
+33268,Park Avenue,3,new york,67679,Standard,15.82,25/03/2023,Ready to Ship
+35298,Church Street,25,new york,35601,Express,13.96,26/03/2023,Out for Delivery
+37431,Cedar Lane,13,new york,22942,Overnight,12.12,27/03/2023,Processing
+31937,Church Street,4,new york,17459,Overnight,11.55,28/03/2023,Delivered
+35732,Maple Avenue,61,new york,54841,Overnight,18.47,29/03/2023,Delivered
+38883,Pine Road,61,new york,62463,Express,11.9,30/03/2023,In Transit
+38246,Pine Road,9,new york,97919,Express,10.19,31/03/2023,Processing
+36490,Pine Road,50,eilat,10647,Standard,10.49,31/03/2023,Delivered
+31849,Maple Avenue,95,new york,20811,Overnight,13.89,02/04/2023,Delayed
+37004,Maple Avenue,97,miami,54462,Express,10.34,03/04/2023,Delayed
+31781,Maple Avenue,51,ness ziona,71733,Overnight,14.94,04/04/2023,Delivered
+34430,Pine Road,68,miami,96788,Overnight,18.49,05/04/2023,In Transit
+33243,Cedar Lane,48,new york,90141,Overnight,11,05/04/2023,Awaiting Pickup
+31603,Main Street,32,beer sheva,94212,Overnight,12.07,07/04/2023,Ready to Ship
+33956,Park Avenue,87,minchen,67265,Standard,15.89,08/04/2023,Out for Delivery
+37984,Elm Street,26,santiago,20849,Express,6,08/04/2023,Out for Delivery
+39525,Broadway,98,new york,82294,Standard,5.76,08/04/2023,In Transit
+31904,High Street,18,tel aviv,25423,Express,13.04,11/04/2023,Out for Delivery
+32803,Oak Street,16,santiago,76607,Standard,17.91,11/04/2023,In Transit
+33597,Church Street,36,new york,43525,Overnight,18.78,11/04/2023,Delayed
+38546,Pine Road,32,beer sheva,78978,Standard,14.06,14/04/2023,Delayed
+32116,Church Street,95,miami,74962,Express,16.78,14/04/2023,Delivered
+30112,Church Street,3,miami,12153,Overnight,8.49,16/04/2023,Processing
+38841,Oak Street,87,ness ziona,69056,Express,6.38,17/04/2023,Ready to Ship
+38643,Maple Avenue,90,beer sheva,28689,Overnight,14.05,18/04/2023,In Transit
+33233,Pine Road,26,tel aviv,73345,Overnight,6.97,18/04/2023,Delayed
+33836,Oak Street,65,ness ziona,16783,Overnight,9.93,20/04/2023,Awaiting Pickup
+30330,Elm Street,60,miami,48473,Overnight,14.38,21/04/2023,Awaiting Pickup
+37091,Oak Street,98,eilat,43725,Overnight,17.68,21/04/2023,Awaiting Pickup
+38248,High Street,69,miami,31198,Overnight,13.94,24/04/2023,In Transit
+39737,Main Street,39,new york,92938,Overnight,10.32,25/04/2023,Out for Delivery
+35731,Maple Avenue,30,miami,24609,Express,12.58,25/04/2023,Awaiting Pickup
+36567,Main Street,10,beer sheva,26636,Overnight,14.48,27/04/2023,In Transit
+39543,High Street,4,beer sheva,32229,Standard,6.2,28/04/2023,In Transit
+30937,Church Street,100,eilat,51075,Overnight,17.34,29/04/2023,Awaiting Pickup
+36331,High Street,73,eilat,88113,Express,5.5,30/04/2023,In Transit
+33346,Oak Street,97,miami,22889,Express,6.71,30/04/2023,Ready to Ship
+32698,Maple Avenue,53,tel aviv,67020,Overnight,18.48,02/05/2023,Out for Delivery
+36000,Main Street,78,eilat,65094,Express,17.98,02/05/2023,Delivered
+38757,Maple Avenue,88,new york,54635,Express,6.45,04/05/2023,Out for Delivery
+33178,Cedar Lane,86,minchen,96847,Standard,17.71,04/05/2023,In Transit
+39271,Pine Road,44,miami,53463,Standard,18.92,06/05/2023,Out for Delivery
+38357,Pine Road,75,santiago,54041,Express,13.82,07/05/2023,Awaiting Pickup
+33375,Church Street,88,new york,64618,Standard,16.19,07/05/2023,Processing
+31038,Oak Street,53,tel aviv,38419,Express,12.68,07/05/2023,Delayed
+32065,Oak Street,37,new york,98528,Express,18.16,10/05/2023,Delayed
+39430,Pine Road,44,new york,10402,Express,9.77,11/05/2023,In Transit
+33738,Broadway,97,new york,45911,Overnight,5.56,12/05/2023,Delayed
+32237,High Street,88,miami,26160,Overnight,8.96,13/05/2023,Ready to Ship
+39961,Main Street,40,new york,59366,Overnight,18.58,14/05/2023,Delivered
+36448,High Street,67,ness ziona,89233,Standard,19.86,14/05/2023,Delivered
+31122,Park Avenue,32,miami,95595,Standard,19.34,14/05/2023,In Transit
+36920,Church Street,24,new york,64860,Standard,16.66,14/05/2023,Out for Delivery
+35836,Cedar Lane,79,ness ziona,71852,Overnight,13.82,18/05/2023,Awaiting Pickup
+37528,High Street,54,minchen,55212,Standard,17.01,19/05/2023,Delivered
+31424,Main Street,68,eilat,23405,Standard,6.55,19/05/2023,Ready to Ship
+33996,Broadway,67,santiago,41127,Overnight,11.4,19/05/2023,In Transit
+30435,High Street,33,eilat,13781,Overnight,8.77,22/05/2023,In Transit
+32466,Broadway,20,new york,95921,Standard,16.64,22/05/2023,Out for Delivery
+33398,Pine Road,50,new york,81337,Standard,17.7,24/05/2023,Delivered
+32983,Main Street,96,santiago,16104,Express,5.55,25/05/2023,Delivered
+37241,Park Avenue,82,miami,93000,Standard,14.15,25/05/2023,Out for Delivery
+39872,High Street,2,santiago,39981,Overnight,6.15,25/05/2023,In Transit
+30247,Maple Avenue,17,ness ziona,80440,Express,19.35,25/05/2023,Processing
+35874,Broadway,46,new york,41612,Overnight,13.12,25/05/2023,Delivered
+37617,Cedar Lane,20,beer sheva,70294,Standard,9.89,30/05/2023,Awaiting Pickup

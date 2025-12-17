@@ -1,0 +1,42 @@
+Product_ID,Product_Name,Category,Available,Price
+1001,Custom Stickers,magnets,0,372
+1002,Custom Labels,labels,0,325
+1003,Decals,patches,0,451
+1004,Temporary Tattoos,patches,1,150
+1005,Iron-Ons,decals,0,158
+1007,Patches,stickers,1,63
+1011,Custom Stickers,stickers,0,498
+1012,Custom Labels,stickers,0,355
+1014,Temporary Tattoos,decals,0,384
+1015,Iron-Ons,magnets,0,499
+1016,Magnets,labels,0,88
+1017,Patches,magnets,0,114
+1018,Packaging Pouches,magnets,1,200
+1020,Static Clings,decals,1,176
+1021,Custom Stickers,labels,0,138
+1022,Custom Labels,labels,0,60
+1023,Decals,patches,0,279
+1024,Temporary Tattoos,labels,1,414
+1025,Iron-Ons,stickers,1,151
+1026,Magnets,decals,1,201
+1027,Patches,labels,1,87
+1028,Packaging Pouches,magnets,1,266
+1029,Name Badges,labels,0,239
+1030,Static Clings,stickers,1,452
+1031,Custom Stickers,decals,0,55
+1032,Custom Labels,decals,0,245
+1033,Decals,labels,1,399
+1034,Temporary Tattoos,magnets,1,380
+1035,Iron-Ons,magnets,0,429
+1036,Magnets,stickers,0,128
+1037,Patches,labels,0,174
+1038,Packaging Pouches,patches,1,388
+1039,Name Badges,magnets,1,478
+1040,Static Clings,patches,0,290
+1041,Custom Stickers,stickers,1,168
+1042,Custom Labels,magnets,1,275
+1044,Temporary Tattoos,stickers,1,422
+1045,Iron-Ons,labels,0,491
+1046,Magnets,patches,0,269
+1047,Patches,decals,1,184
+1049,Name Badges,decals,0,461
